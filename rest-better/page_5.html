@@ -1,0 +1,420 @@
+<!doctype html>
+<html lang="en-US">
+  <head>
+    <meta charset="utf-8">
+    <!-- Created using Storyline 360 - http://www.articulate.com  -->
+    <!-- version: 3.73.30119.0 -->
+    <title></title>
+    <meta http-equiv="x-ua-compatible" content="IE=edge"/>
+    <meta name="viewport" content="width=device-width,initial-scale=1,user-scalable=no,shrink-to-fit=no,minimal-ui"/>
+    <meta name="apple-mobile-web-app-capable" content="yes"/>
+
+    <script src="https://code.jquery.com/jquery-3.6.4.min.js" integrity="sha256-oP6HI9z1XaZNBrJURtCoUT5SUnxFr8s3BzRl+cbzUq8=" crossorigin="anonymous"></script>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-KK94CHFLLe+nY2dmCWGMq91rCGa5gtU4mk92HdvYe+M/SXH301p5ILy+dN9+nJOZ" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha3/dist/js/bootstrap.bundle.min.js" integrity="sha384-ENjdO4Dr2bkBIFxQpeoTz1HIcje39Wm4jDKdf19U8gI4ddQ3GYNS7NTKfAdVQSZe" crossorigin="anonymous"></script>
+    
+    <link rel="stylesheet" href="../assets/css/rest.css?ver=1.1.2">
+
+    <style>
+      .slide-content {
+        font-size: 1.1rem;
+      }
+      .modal-dialog {
+          border: none;
+          background: url('../assets/images/modal-bg.png');
+          background-position: center;
+          background-repeat: no-repeat;
+          background-size: 100% 100%;
+          min-height: 300px;
+      }
+      .modal-content,
+      .modal-header {
+          background: transparent;
+          border: none;
+      }
+
+      .modal-body {
+          padding: 1.5rem 1.5rem 2.5rem;
+      }
+
+      .ac_img, .temp_1_overlay, .temp_2_overlay {
+        pointer-events: none;
+      }
+      .slide-content {
+        z-index: 10;
+        position: relative;
+      }
+  </style>
+    
+  </head>
+  <body>
+
+    <div class="page_6_background bg_height">
+      <div class="temp_1_overlay"></div>
+      <div class="temp_2_overlay"></div>
+      <div class="container container-pd-3">
+
+        <div class="row top-header">
+          <div class="col-sm-12">
+            <h2 class="orange_header pg-title header-mt-1"><strong>Set the Stage for Quality Sleep</strong></h2>
+            <p class="small-text">Get ready to dive into the world of restful slumber. Simply pick the right answers to learn the key benefits of getting quality sleep.</p>
+          </div>
+        </div>
+
+        <div class="slide-content row w-100 slider1 mt-5" id="noise_slide1">
+          <div class="col-md-7 col-sm-12 ">
+          </div>
+          <div class="col-md-5 col-sm-12 slide_flex flex-column">
+
+            <h3 class="blue_header">Noise</h3>
+
+            <div class="mt-4 mb-3">
+              Is it better to sleep in silence or with noise?
+            </div>
+
+            <div class="option noise_1">
+              <span class="choice_circle">A</span> In Silence
+            </div>
+
+            <div class="option noise_2">
+              <span class="choice_circle">B</span> With Noise
+            </div>
+
+            <div class="option noise_3">
+              <span class="choice_circle">C</span> Could be Both!
+            </div>
+
+          </div>
+        </div>
+      
+        <div class="slide-content row w-100 slider2 mt-5" id="temp_slide1">
+          <div class="col-md-7 col-sm-12 ">
+          </div>
+          <div class="col-md-5 col-sm-12 slide_flex flex-column">
+            <h3 class="green_header">Temperature</h3>
+            <div class="mt-4 mb-3">What is the ideal room temperature for sleeping?</div>
+            
+            <div class="option temp_1">
+              <span class="choice_circle">A</span> 16-18° celsius
+            </div>
+
+            <div class="option temp_2">
+              <span class="choice_circle">B</span> 19-21° celsius
+            </div>
+
+            <div class="option temp_3">
+              <span class="choice_circle">C</span> 22-23° celsius
+            </div>
+
+            <div class="option temp_4">
+              <span class="choice_circle">D</span> 24-25° celsius
+            </div>
+
+          </div>
+        </div>
+      
+        <div class="slide-content row w-100 slider3 mt-5" id="light_slide1">
+          <div class="col-md-7 col-sm-12 ">
+          </div>
+          <div class="col-md-5 col-sm-12 slide_flex flex-column">
+            <h3 class="yellow_header">Light</h3>
+            <div class="mt-4 mb-3">What is the hormone that helps us to fall asleep easily at night?</div>
+          
+            <div class="option light_1">
+              <span class="choice_circle">A</span> Insulin
+            </div>
+
+            <div class="option light_2">
+              <span class="choice_circle">B</span> Melatonin
+            </div>
+
+            <div class="option light_3">
+              <span class="choice_circle">C</span> Adrenaline
+            </div>
+
+            <div class="option light_4">
+              <span class="choice_circle">D</span> Cortisol
+            </div>
+          </div>
+        </div>
+
+        <div class="bed_container">
+          <img class="ac_img" id="dark_ac" src="../assets/images/rest/dark-ac.png" alt="ac"/>
+          <img class="ac_img" id="bright_ac" src="../assets/images/rest/normal-ac.png" alt="ac"/>
+          <img class="bed_img" id="bright_bed" src="../assets/images/rest/page_6_bg.png" alt="bedroom"/>
+          <img class="bed_img" id="dark_bed" src="../assets/images/rest/dark_bed_cropped.png" alt="bedroom"/>
+          <img class="lamp" src="../assets/images/rest/light_glow.png" alt="glow"/>
+          <img class="clock" src="../assets/images/rest/clock_animate.gif" alt="clock"/>
+        </div>
+
+      </div>
+    </div>
+
+    <div class="modal fade" id="answerModal" tabindex="-1" aria-labelledby="answerModalLabel" aria-hidden="true">
+      <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content">
+          <div class="modal-body">
+
+              <div class="answers noise_answer">
+
+                <div class="row">
+
+                  <div class="col-2">
+                    <img src="../assets/images/excercise/tick.png" width="80%" alt="correct">
+                  </div>
+
+                  <div class="col-10">
+                    <div class="title ">
+                      <h3 class="orange_header mb-0"><strong>Correct!</strong></h3>
+                      <h3 class="orange_header mb-0"><strong>Could be Both!</strong></h3>
+                    </div>
+    
+                    <div class="description mt-2">
+                      A silent environment would be most conductive for sleep. However, certain noises such as white noise can also act as an "acoustic perfume" to drown out noises that may disrupt your sleep!
+                    </div>
+    
+                    <div class="tips mt-3">
+                      <h4 class="green_header mb-2">Tips to make your room quieter:</h4>
+
+                      <ul>
+                        <li>Turn off all mobile alerts</li>
+                        <li>Use soft or cushioned surfaces which help to absorb sound better</li>
+                        <li>Add white noise to the room<br/>(i.e. whirring sound of fan)</li>
+                      </ul>
+    
+                    </div>
+                  </div>
+
+                </div>
+
+                <a class="nextbtn" onclick="showTemperature()">Next</a>
+              </div>
+
+              <div class="answers temp_answer">
+
+                <div class="row">
+
+                  <div class="col-2">
+                    <img src="../assets/images/excercise/tick.png" width="80%" alt="correct">
+                  </div>
+
+                  <div class="col-10">
+                    <div class="title ">
+                      <h3 class="orange_header mb-0"><strong>Correct!</strong></h3>
+                      <h3 class="orange_header mb-0"><strong>24-25° celsius</strong></h3>
+                    </div>
+    
+                    <div class="description mt-2">
+                      At this temperature, your organs will neither feel excessively hot or cold, providing the highest level of comfort for sleep at night!
+                    </div>
+    
+                    <div class="tips mt-3">
+                      <h4 class="green_header mb-2">Tips to lower your room/body temperature:</h4>
+
+                      <ul>
+                        <li>Open the windows for better ventilation</li>
+                        <li>Use air conditioning</li>
+                        <li>Take a warm bath an hour before bed to promote a natural cool-down effect</li>
+                        <li>Wear breathable sleepwear</li>
+                      </ul>
+    
+                    </div>
+                  </div>
+
+                </div>
+                <a class="nextbtn" onclick="showLight()">Next</a>
+              </div>
+
+              <div class="answers light_answer">
+                <div class="row">
+
+                  <div class="col-2">
+                    <img src="../assets/images/excercise/tick.png" width="80%" alt="correct">
+                  </div>
+
+                  <div class="col-10">
+                    <div class="title ">
+                      <h3 class="orange_header mb-0"><strong>Correct!</strong></h3>
+                      <h3 class="orange_header mb-0"><strong>Melatonin</strong></h3>
+                    </div>
+    
+                    <div class="description mt-2">
+                      In the presence of dim lights, the production of melatonin (a hormone that promotes sleepiness) is the highest, helping us to fall asleep more easily.
+                    </div>
+    
+                    <div class="tips mt-3">
+                      <h4 class="green_header mb-2">Tips to make your room darker:</h4>
+
+                      <ul>
+                        <li>Use curtains or blinds</li>
+                        <li>Wear an eye mask</li>
+                        <li>Use warm lights instead of cool lights</li>
+                      </ul>
+    
+                    </div>
+                  </div>
+
+                </div>
+                <a class="nextbtn" onclick="showNoise()">Next</a>
+              </div>
+            
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script type="text/javascript">
+      $(document).ready(function(){
+        showNoise();
+
+        $(".temp_1").hover(function () {
+          $(".temp_1_overlay").show();
+          $(".temp_1_overlay").css('opacity','0.9');
+        });
+
+        $( ".temp_1" ).mouseleave(function() {
+          $(".temp_1_overlay").css('opacity','1');
+        });
+
+        $(".temp_2").hover(function () {
+          $(".temp_1_overlay").show();
+          $(".temp_1_overlay").css('opacity','0.5');
+        });
+
+        $( ".temp_2" ).mouseleave(function() {
+          $(".temp_1_overlay").css('opacity','1');
+        });
+        
+        $(".temp_3").hover(function () {
+          $(".temp_2_overlay").show();
+          $(".temp_1_overlay").hide();
+          $(".temp_2_overlay").css('opacity','0.6');
+        });
+
+        $( ".temp_3" ).mouseleave(function() {
+          $(".temp_2_overlay").hide();
+          $(".temp_1_overlay").show();
+        });
+
+        $(".temp_4").hover(function () {
+          $(".temp_2_overlay").show();
+          $(".temp_1_overlay").hide();
+          $(".temp_2_overlay").css('opacity','1');
+        });
+
+        //Clock
+
+        $(".noise_3").click(function(){
+          $('.answers').hide();
+          $('.noise_answer').show();
+          $('#answerModal').modal('show');
+          $('.noise_3 .choice_circle').css('background-color', '#e6520a');
+        });
+
+        //Bed
+
+        $(".temp_4").click(function(){
+          $('.answers').hide();
+          $('.temp_answer').show();
+          $('#answerModal').modal('show');
+          $('.temp_4 .choice_circle').css('background-color', '#e6520a');
+        });
+
+        //Lamp
+
+        $(".light_2").click(function(){
+          $('.answers').hide();
+          $('.light_answer').show();
+          $('#answerModal').modal('show');
+          $('.light_2 .choice_circle').css('background-color', '#e6520a');
+        });
+
+      });
+
+      function showNoise() {
+        $('#answerModal').modal('hide');
+
+        $('.blue_temp_btn').addClass("active");
+          $(".green_temp_btn").removeClass("active");
+          $(".yellow_temp_btn").removeClass("active");
+
+          $(".temp_1_overlay").hide();
+          $(".temp_2_overlay").hide();
+
+          $(".slider1").show();
+          $(".slider2").hide();
+          $(".slider3").hide();
+
+          $(".bed_container").css('opacity','1');
+
+          $(".orange_header").css('color','rgb(250 126 40)');
+
+          $("#dark_bed").hide();
+          $(".lamp").hide();
+          $("#bright_bed").show();
+          $(".clock").show();
+
+          $("#dark_ac").hide();
+          $("#bright_ac").show();
+
+          $(".page_6_background").css("background-color",'inherit');
+      }
+
+      function showTemperature() {
+        $('#answerModal').modal('hide');
+
+        $('.blue_temp_btn').removeClass("active");
+          $(".green_temp_btn").addClass("active");
+          $(".yellow_temp_btn").removeClass("active");
+
+          $(".slider1").hide();
+          $(".slider2").show();
+          $(".slider3").hide();
+
+          $(".temp_1_overlay").show();
+          $(".temp_2_overlay").hide();
+
+          $("#dark_bed").hide();
+          $(".lamp").hide();
+          $("#bright_bed").show();
+          $(".clock").hide();
+
+          $("#dark_ac").hide();
+          $("#bright_ac").show();
+
+          $(".orange_header").css('color','rgb(250 126 40)');
+
+          $(".page_6_background").css("background-color",'inherit');
+      }
+
+      function showLight() {
+        $('#answerModal').modal('hide');
+
+        $('.blue_temp_btn').removeClass("active");
+          $(".green_temp_btn").removeClass("active");
+          $(".yellow_temp_btn").addClass("active");
+
+          $(".temp_1_overlay").hide();
+          $(".temp_2_overlay").hide();
+
+          $(".slider1").hide();
+          $(".slider2").hide();
+          $(".slider3").show();
+
+          $("#bright_bed").hide();
+          $("#dark_bed").show();
+          $(".lamp").show();
+          $(".clock").hide();
+
+          $("#dark_ac").show();
+          $("#bright_ac").hide();
+
+          $(".page_6_background").css("background-color",'#6da8c2');
+          $(".bed_container").css('opacity','1');
+
+          $(".pg-title").css('color','white');
+      }
+    </script>
+  </body>
+
+</html>

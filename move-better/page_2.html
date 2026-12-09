@@ -1,0 +1,495 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <meta http-equiv="X-UA-Compatible" content="ie=edge">
+        <meta name="description" content="">
+        <meta name="author" content="">
+        <meta name="keywords" content="">
+
+        <title>Skills-related Components</title>
+
+        <link rel="shortcut icon" href="../assets/images/SSC.png" />
+
+        <!-- Fonts start -->
+            <!-- <link rel="preconnect" href="https://fonts.googleapis.com"> -->
+        <!-- Fonts end -->
+        <script src="https://code.jquery.com/jquery-3.6.4.min.js" integrity="sha256-oP6HI9z1XaZNBrJURtCoUT5SUnxFr8s3BzRl+cbzUq8=" crossorigin="anonymous"></script>
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-KK94CHFLLe+nY2dmCWGMq91rCGa5gtU4mk92HdvYe+M/SXH301p5ILy+dN9+nJOZ" crossorigin="anonymous">
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha3/dist/js/bootstrap.bundle.min.js" integrity="sha384-ENjdO4Dr2bkBIFxQpeoTz1HIcje39Wm4jDKdf19U8gI4ddQ3GYNS7NTKfAdVQSZe" crossorigin="anonymous"></script>
+        
+        <!-- CSS start -->
+            <link rel="stylesheet" href="../assets/vendor/bootstrap/css/bootstrap.min.css">
+            <link rel="stylesheet" href="../assets/css/move.min.css?v=1.1.8">
+        <!-- CSS end -->
+
+        <style>
+            .modal-dialog {
+                border: none;
+                background: url('../assets/images/modal-bg.png');
+                background-position: center;
+                background-repeat: no-repeat;
+                background-size: 100% 100%;
+                min-height: 250px;
+            }
+            .modal-content,
+            .modal-header {
+                background: transparent;
+                border: none;
+            }
+
+            .modal-body {
+                padding: 1.5rem;
+            }
+        </style>
+    </head>
+    <body>
+
+        <div class="mv-contentwrapper">
+            
+            <div class="skills_section">
+            
+                <div class="title_holder">
+                    <h3>Skill-Related Components</h3>
+                    <p>Complete the quiz!</p>
+                </div>
+                
+                <div class="quiz_wrapper w-100 quiz_1 active">
+                    <div class="quiz-container w-100 h-100 d-flex">
+                        <div class="w-100 h-100 row justify-content-center align-items-center m-auto px-3">
+                            <div class="col-12 col-sm-6 m-auto text-center quiz-img">
+                            </div>
+
+                            <div class="col-12 col-sm-6 mb-5 quiz_content_txt ">
+                                <div class="quiz_text">
+                                    <p>Agility is the ability of the body to quickly change direction with great precision in response to a stimulus while maintaining control.</p>
+                                    <p>Which of these activities require agility?</p>
+                                    <div class="cb_holder">
+                                        <label class="ip_container">Running a marathon
+                                            <input type="checkbox" class="cb">
+                                            <span class="checkmark"></span>
+                                        </label>
+                                        <label class="ip_container">Bouncing a basketball 
+                                            <input type="checkbox" class="cb">
+                                            <span class="checkmark"></span>
+                                        </label>
+                                        <label class="ip_container">Throwing a shotput
+                                            <input type="checkbox" class="cb ">
+                                            <span class="checkmark"></span>
+                                        </label>
+                                        <label class="ip_container">Side-stepping to avoid opponents
+                                            <input type="checkbox" class="cb correct_answer">
+                                            <span class="checkmark"></span>
+                                        </label>
+                                    </div>
+                                </div>
+
+                                <div class="d-flex justify-content-end mt-5">
+                                    <div class="btn btn-primary check_btn play_button ">
+                                        <div>Check Answer</div>
+                                    </div>
+                                </div>
+                                <div class="d-flex justify-content-between mt-4 pb-3">
+                                    <div></div>
+
+                                    <div class="btn btn-primary nxt_btn play_button ">
+                                        <div>Next</div>
+                                    </div>
+                                </div>
+                                
+                            </div>
+                            
+                        </div>
+                    </div>
+                    
+                </div>
+                
+                <div class="quiz_wrapper w-100 quiz_2">
+                    <div class="quiz-container w-100 h-100 d-flex">
+                        <div class="w-100 h-100 row justify-content-center align-items-center m-auto px-3">
+                            
+                            <div class="col-12 col-sm-6 m-auto text-center quiz-img">
+                            </div>
+                            <div class="col-12 col-sm-6 mb-5 quiz_content_txt ">
+                                <div class="quiz_text">
+                                    <p>Coordination is the ability to use the senses, such as sight and hearing, together with body parts in performing tasks smoothly and accurately.</p>
+                                    <p>Which of these activities require coordination?</p>
+                                    <div class="cb_holder">
+                                        <label class="ip_container">Executing a tennis serve
+                                            <input type="checkbox" class="cb correct_answer">
+                                            <span class="checkmark"></span>
+                                        </label>
+                                        <label class="ip_container">Juggling a set of balls
+                                            <input type="checkbox" class="cb correct_answer">
+                                            <span class="checkmark"></span>
+                                        </label>
+                                        <label class="ip_container">Executing a sit and reach
+                                            <input type="checkbox" class="cb correct_answer">
+                                            <span class="checkmark"></span>
+                                        </label>
+                                        <label class="ip_container">Executing a pull up
+                                            <input type="checkbox" class="cb">
+                                            <span class="checkmark"></span>
+                                        </label>
+                                    </div>
+
+                                </div>
+                                <div class="d-flex justify-content-end mt-5">
+                                    <div class="btn btn-primary check_btn play_button ">
+                                        <div>Check Answer</div>
+                                    </div>
+                                </div>
+                                <div class="d-flex justify-content-between mt-4 pb-3">
+                                    <div class="btn btn-primary prev_btn play_button ">
+                                        <div>Prev</div>
+                                    </div>
+
+                                    <div class="btn btn-primary nxt_btn play_button ">
+                                        <div>Next</div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                </div>
+
+                <div class="quiz_wrapper w-100 quiz_3">
+                    <div class="quiz-container w-100 h-100 d-flex">
+                        <div class="w-100 h-100 row justify-content-center align-items-center m-auto px-3">
+                            <div class="col-12 col-sm-6 m-auto text-center quiz-img">   
+                            </div>
+                            <div class="col-12 col-sm-6 mb-5 quiz_content_txt ">
+                                <div class="quiz_text">
+                                    <p>Balance is the ability to control their body movement and stay upright against gravity.</p>
+                                    <p>Which of these activities require balance?</p>
+                                    <div class="cb_holder">
+                                        <label class="ip_container">Executing a lunge
+                                            <input type="checkbox" class="cb correct_answer">
+                                            <span class="checkmark"></span>
+                                        </label>
+                                        <label class="ip_container">Skiing down a slope
+                                            <input type="checkbox" class="cb correct_answer">
+                                            <span class="checkmark"></span>
+                                        </label>
+                                        <label class="ip_container">Posing a yoga stand
+                                            <input type="checkbox" class="cb correct_answer">
+                                            <span class="checkmark"></span>
+                                        </label>
+                                        <label class="ip_container">Doing a push-up
+                                            <input type="checkbox" class="cb correct_answer">
+                                            <span class="checkmark"></span>
+                                        </label>
+                                    </div>
+
+                                </div>
+                                <div class="d-flex justify-content-end mt-5">
+                                    <div class="btn btn-primary check_btn play_button ">
+                                        <div>Check Answer</div>
+                                    </div>
+                                </div>
+                                <div class="d-flex justify-content-between mt-4 pb-3">
+                                    <div class="btn btn-primary prev_btn play_button ">
+                                        <div>Prev</div>
+                                    </div>
+
+                                    <div class="btn btn-primary nxt_btn play_button ">
+                                        <div>Next</div>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                        </div>
+                    </div>
+                    
+                </div>
+
+                <div class="quiz_wrapper w-100 quiz_4">
+                    <div class="quiz-container w-100 h-100 d-flex">
+                        <div class="w-100 h-100 row justify-content-center align-items-center m-auto px-3">
+                            <div class="col-12 col-sm-6 m-auto text-center quiz-img">
+                                
+                            </div> 
+                            <div class="col-12 col-sm-6 mb-5 quiz_content_txt ">
+                                <div class="quiz_text">
+                                    <p>Power is the ability to apply maximum force as quickly as possible.</p>
+                                    <p>Which of these activities require power?</p>
+                                    <div class="cb_holder">
+                                        <label class="ip_container">Throwing a javelin 
+                                            <input type="checkbox" class="cb correct_answer">
+                                            <span class="checkmark"></span>
+                                        </label>
+                                        <label class="ip_container">Bouncing a ball 
+                                            <input type="checkbox" class="cb correct_answer">
+                                            <span class="checkmark"></span>
+                                        </label>
+                                        <label class="ip_container">Executing a standing broad jump
+                                            <input type="checkbox" class="cb correct_answer">
+                                            <span class="checkmark"></span>
+                                        </label>
+                                        <label class="ip_container">Carrying a heavy load across a distance
+                                            <input type="checkbox" class="cb ">
+                                            <span class="checkmark"></span>
+                                        </label>
+                                    </div>
+
+                                </div>
+                                <div class="d-flex justify-content-end mt-5">
+                                    <div class="btn btn-primary check_btn play_button ">
+                                        <div>Check Answer</div>
+                                    </div>
+                                </div>
+                                <div class="d-flex justify-content-between mt-4 pb-3">
+                                    <div class="btn btn-primary prev_btn play_button ">
+                                        <div>Prev</div>
+                                    </div>
+
+                                    <div class="btn btn-primary nxt_btn play_button ">
+                                        <div>Next</div>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                        </div>
+                    </div>
+                    
+                </div>
+
+                <div class="quiz_wrapper w-100 quiz_5">
+                    <div class="quiz-container w-100 h-100 d-flex">
+                        <div class="w-100 h-100 row justify-content-center align-items-center m-auto px-3">
+                            <div class="col-12 col-sm-6 m-auto text-center quiz-img">
+                            </div>
+                            <div class="col-12 col-sm-6 mb-5 quiz_content_txt ">
+                                <div class="quiz_text">
+                                    <p>Reaction time is the time taken to respond to a stimulus.</p>
+                                    <p>Which of these activities require reaction time?</p>
+                                    <div class="cb_holder">
+                                        <label class="ip_container">Returning tennis serve
+                                            <input type="checkbox" class="cb correct_answer">
+                                            <span class="checkmark"></span>
+                                        </label>
+                                        <label class="ip_container">Saving a penalty kick
+                                            <input type="checkbox" class="cb correct_answer">
+                                            <span class="checkmark"></span>
+                                        </label>
+                                        <label class="ip_container">Throwing a shot put
+                                            <input type="checkbox" class="cb">
+                                            <span class="checkmark"></span>
+                                        </label>
+                                        <label class="ip_container">Doing a yoga stand
+                                            <input type="checkbox" class="cb">
+                                            <span class="checkmark"></span>
+                                        </label>
+                                    </div>
+
+                                </div>
+                                <div class="d-flex justify-content-end mt-5">
+                                    <div class="btn btn-primary check_btn play_button ">
+                                        <div>Check Answer</div>
+                                    </div>
+                                </div>
+                                <div class="d-flex justify-content-between mt-4 pb-3">
+                                    <div class="btn btn-primary prev_btn play_button ">
+                                        <div>Prev</div>
+                                    </div>
+
+                                    <div class="btn btn-primary nxt_btn play_button ">
+                                        <div>Next</div>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                        </div>
+                    </div>
+                    
+                    
+                </div>
+
+                <div class="quiz_wrapper w-100 quiz_6">
+                    <div class="quiz-container w-100 h-100 d-flex">
+                        <div class="w-100 h-100 row justify-content-center align-items-center m-auto px-3">
+                            <div class="col-12 col-sm-6 m-auto text-center quiz-img">
+                            </div>
+
+                            <div class="col-12 col-sm-6 mb-5 quiz_content_txt ">
+                                <div class="quiz_text">
+                                    <p>Speed is the ability to move within a short period of time.</p>
+                                    <p>Which of these activities requires speed?</p>
+                                    <div class="cb_holder">
+                                        <label class="ip_container">Sprinting towards a finishing line
+                                            <input type="checkbox" class="cb correct_answer">
+                                            <span class="checkmark"></span>
+                                        </label>
+                                        <label class="ip_container">Executing a lunge
+                                            <input type="checkbox" class="cb">
+                                            <span class="checkmark"></span>
+                                        </label>
+                                        <label class="ip_container">Kicking a ball towards a goal
+                                            <input type="checkbox" class="cb">
+                                            <span class="checkmark"></span>
+                                        </label>
+                                        <label class="ip_container">Juggling a football
+                                            <input type="checkbox" class="cb">
+                                            <span class="checkmark"></span>
+                                        </label>
+                                    </div>
+                                </div>
+
+                                <div class="d-flex justify-content-end mt-5">
+                                    <div class="btn btn-primary check_btn play_button ">
+                                        <div>Check Answer</div>
+                                    </div>
+                                </div>
+                                <div class="d-flex justify-content-between mt-4 pb-3">
+                                    <div class="btn btn-primary prev_btn play_button ">
+                                        <div>Prev</div>
+                                    </div>
+                                    <div></div>
+                                </div>
+                                
+                            </div>
+                            
+                        </div>
+                    </div>
+                    
+                </div>
+
+            </div>
+        </div>
+        
+        <div class="modal fade" id="answerModal" tabindex="-1" aria-labelledby="answerModalLabel" aria-hidden="true">
+            <div class="modal-dialog modal-lg modal-dialog-centered">
+              <div class="modal-content">
+                <!-- <div class="modal-header">
+                  <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div> -->
+                <div class="modal-body">
+
+                    <div class="answers answer_1">
+                        <div class="option_1 text-danger">
+                            <p class="mt-2 mb-0 font-weight-bold fs-5">Running a marathon: Wrong</p>
+                            <p>Running a marathon requires endurance and stamina rather than agility. It involves maintaining a steady pace over a long distance.</p>
+                        </div>
+                        <div class="option_2 text-danger">
+                            <p class="mt-2 mb-0 font-weight-bold fs-5">Bouncing a basketball: Wrong</p>
+                            <p>While bouncing a basketball demands some coordination, it is not primarily a power activity. Power activity involves applying maximum force as quickly as possible.</p>
+                        </div>
+                        <div class="option_3 text-danger">
+                            <p class="mt-2 mb-0 font-weight-bold fs-5">Throwing a shotput: Wrong</p>
+                            <p>Throwing a shotput requires strength and technique but does not involve the quick changes in direction characteristic of agility exercises.</p>
+                        </div>
+                        <div class="option_4 text-success">
+                            <p class="mt-2 mb-0 font-weight-bold fs-5 ">Side-stepping to avoid opponents: Right</p>
+                            <p>Side-stepping to avoid opponents in sports or other activities requires agility as it involves rapid changes in direction in response to external stimuli.</p>
+                        </div>
+                    </div>
+
+                    <div class="answers answer_2">
+                        <div class="option_1 text-success">
+                            <p class="mt-2 mb-0 font-weight-bold fs-5 ">Executing a tennis serve: Right</p>
+                            <p>The tennis serve involves precise coordination between the tossing arm, the hitting arm, and the legs for an effective and accurate shot.</p>
+                        </div>
+                        <div class="option_2 text-success">
+                            <p class="mt-2 mb-0 font-weight-bold fs-5">Juggling a set of balls: Right</p>
+                            <p>Juggling requires excellent hand-eye coordination to toss and catch the balls in a rhythmic and controlled manner.</p>
+                        </div>
+                        <div class="option_3 text-danger">
+                            <p class="mt-2 mb-0 font-weight-bold fs-5">Executing a sit and reach: Wrong</p>
+                            <p>The sit and reach test assesses flexibility rather than coordination. It measures the ability to stretch the hamstrings and lower back, but coordination is not a significant factor.</p>
+                        </div>
+                        <div class="option_4 text-danger">
+                            <p class="mt-2 mb-0 font-weight-bold fs-5">Executing a pull up: Wrong</p>
+                            <p>Performing a pull-up mainly requires upper body strength and stability, not coordination. The movement is relatively straightforward and does not involve complex coordination of body parts.</p>
+                        </div>
+                    </div>
+
+                    <div class="answers answer_3">
+                        <div class="option_1 text-success">
+                            <p class="mt-2 mb-0 font-weight-bold fs-5">Executing a lunge: Yes</p>
+                            <p>Executing a lunge demands balance as it involves maintaining stability on two legs while lowering the body with control.</p>
+                        </div>
+                        <div class="option_2 text-success">
+                            <p class="mt-2 mb-0 font-weight-bold fs-5">Skiing down a slope: Yes</p>
+                            <p>Skiing down a slope requires balance to navigate the uneven terrain and maintain stability on the skis.</p>
+                        </div>
+                        <div class="option_3 text-success">
+                            <p class="mt-2 mb-0 font-weight-bold fs-5">Posing a yoga stand: Yes</p>
+                            <p>Posing a yoga stand requires balance as it involves standing on one leg and finding stability while holding a specific posture.</p>
+                        </div>
+                        <div class="option_4 text-success">
+                            <p class="mt-2 mb-0 font-weight-bold fs-5">Doing a push-up: Yes</p>
+                            <p>Doing a push-up requires balance as it involves maintaining a plank position with support from multiple points of contact. The body must remain stable and aligned during the momement.</p>
+                        </div>
+                    </div>
+
+                    <div class="answers answer_4">
+                        <div class="option_1  text-success">
+                            <p class="mt-2 mb-0 font-weight-bold fs-5">Throwing a javelin: Correct</p>
+                            <p>Throwing a javelin requires power as it involves using explosive force to propel the javelin over a distance.</p>
+                        </div>
+                        <div class="option_2 text-danger">
+                            <p class="mt-2 mb-0 font-weight-bold fs-5">Bouncing a ball : Wrong</p>
+                            <p>While bouncing a basketball demands some coordination, it is not primarily a power activity. Power activity involves applying maximum force as quickly as possible.</p>
+                        </div>
+                        <div class="option_3 text-success">
+                            <p class="mt-2 mb-0 font-weight-bold fs-5">Executing a standing broad jump: Correct</p>
+                            <p>Standing broad jump requires power as it involves propelling the body forward using explosive leg strength.</p>
+                        </div>
+                        <div class="option_4 text-danger">
+                            <p class="mt-2 mb-0 font-weight-bold fs-5">Carrying a heavy load across a distance: Wrong</p>
+                            <p>Carrying a heavy load across a distance requires muscular endurance and strength rather than muscular power.</p>
+                        </div>
+                    </div>
+
+                    <div class="answers answer_5">
+                        <div class="option_1 text-success">
+                            <p class="mt-2 mb-0 font-weight-bold fs-5">Returning tennis serve: Correct</p>
+                            <p>Returning a tennis serve requires quick reaction time, as the player must react swiftly to the ball's trajectory and speed to make an effective return shot.</p>
+                        </div>
+                        <div class="option_2 text-success">
+                            <p class="mt-2 mb-0 font-weight-bold fs-5">Saving a penalty kick: Correct</p>
+                            <p>Saving a penalty kick in sports like soccer requires rapid reaction time from the goalkeeper to anticipate and block the incoming shot.</p>
+                        </div>
+                        <div class="option_3 text-danger">
+                            <p class="mt-2 mb-0 font-weight-bold fs-5">Throwing a shot put: Wrong</p>
+                            <p>Throwing a shot put is not primarily about reaction time. It is a strength-based activity that requires power and technique, but quick responses to external stimuli are not the focus.</p>
+                        </div>
+                        <div class="option_4 text-danger">
+                            <p class="mt-2 mb-0 font-weight-bold fs-5">Doing a yoga stand: Wrong</p>
+                            <p>Doing a yoga stand does not require reaction time. It is more about balance, flexibility, and strength, rather than quick responses to stimuli.</p>
+                        </div>
+                    </div>
+
+                    <div class="answers answer_6">
+                        <div class="option_1 text-success">
+                            <p class="mt-2 mb-0 font-weight-bold fs-5">Sprinting towards a finishing line: Correct</p>
+                            <p>Sprinting towards a finishing line demands speed as it involves running at maximum velocity to cover the distance in the shortest time possible.</p>
+                        </div>
+                        <div class="option_2 text-danger">
+                            <p class="mt-2 mb-0 font-weight-bold fs-5">Executing a lunge: Wrong</p>
+                            <p>Executing a lunge primarily focuses on strength, balance, and control, not speed. It involves a controlled movement to work on specific muscle groups.</p>
+                        </div>
+                        <div class="option_3 text-danger">
+                            <p class="mt-2 mb-0 font-weight-bold fs-5">Kicking a ball towards a goal: Wrong</p>
+                            <p>Kicking a ball towards a goal may involve accuracy and technique, but it is not solely about speed. It requires skill and strategy to aim for the goal.</p>
+                        </div>
+                        <div class="option_4 text-danger">
+                            <p class="mt-2 mb-0 font-weight-bold fs-5">Juggling a football: Wrong</p>
+                            <p>Juggling a football tests eye-legs coordination but does not require speed as its main component.</p>
+                        </div>
+                    </div>
+                  
+                </div>
+              </div>
+            </div>
+          </div>
+
+        <!-- JS start -->
+            <!-- <script src="../assets/vendor/jquery/js/jquery-3.6.0.min.js" crossorigin="anonymous"></script>
+            <script src="../assets/vendor/bootstrap/js/bootstrap.min.js" crossorigin="anonymous"></script> -->
+            <script src="../assets/js/skills.js?ver=1.0.1"></script>
+        <!-- JS end -->
+    </body>
+</html>

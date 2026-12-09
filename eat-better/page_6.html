@@ -1,0 +1,438 @@
+<!doctype html>
+<html lang="en-US">
+<head>
+  <meta charset="utf-8">
+
+  <title>Eat Better - Eat, train and gain!</title>
+  <meta http-equiv="x-ua-compatible" content="IE=edge"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1,user-scalable=no,shrink-to-fit=no,minimal-ui"/>
+  <meta name="apple-mobile-web-app-capable" content="yes"/>
+
+  <script src="https://code.jquery.com/jquery-3.6.4.min.js" integrity="sha256-oP6HI9z1XaZNBrJURtCoUT5SUnxFr8s3BzRl+cbzUq8=" crossorigin="anonymous"></script>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-KK94CHFLLe+nY2dmCWGMq91rCGa5gtU4mk92HdvYe+M/SXH301p5ILy+dN9+nJOZ" crossorigin="anonymous">
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha3/dist/js/bootstrap.bundle.min.js" integrity="sha384-ENjdO4Dr2bkBIFxQpeoTz1HIcje39Wm4jDKdf19U8gI4ddQ3GYNS7NTKfAdVQSZe" crossorigin="anonymous"></script>
+  
+  <link rel="stylesheet" href="../assets/css/eat.css?ver=1.1.1">
+  <link rel="stylesheet" href="../assets/css/eat4.css?ver=1.1.7">
+  <link rel="stylesheet" href="../assets/css/eat6.css?ver=1.1.8">
+  
+</head>
+  
+<body class="page6">
+
+    <div class="container_width">
+      <div class="col-12 col-sm-8">
+        <h2 class="orange header">Nutritional tips for exercise</h2>
+      </div>
+
+      <div class="row big_wrapper">
+        <div class="left_container">
+            <img class="before_img body_img img-fluid active" src="../assets/images/excercise/before_exercise.png" alt="before exercise"/>
+            <img class="during_img body_img img-fluid" src="../assets/images/excercise/during_exercise.png" alt="during exercise"/>
+            <img class="after_img body_img img-fluid" src="../assets/images/excercise/after_exercise.png" alt="after exercise"/>
+        </div>
+        <div class="right_container">
+            <div class="buttons d-flex justify-content-between">
+                <button class="btn big_btn before_btn active" data-type="before">Before Exercise</button>
+                <button class="btn big_btn during_btn" data-type="during">During Exercise</button>
+                <button class="btn big_btn after_btn" data-type="after">After Exercise</button>
+            </div>
+            <div class="info">
+                <div class="before_info">
+                    Make sure to fuel up with some carbs <strong>2-3 hours before you start</strong>. 
+                    The harder you train, the more energy you need, so it's important to eat smart!
+                    <br>
+                    <br>
+                    <strong>Can you guess the ideal source of energy?</strong> Click on the icons to answer!
+                </div>
+                <div class="during_info">
+                    When you're exercising for <strong>more than 60 minutes at a moderate to high intensity</strong>, 
+                    it's important to keep your energy levels up by consuming 30-60 g of carbs every hour.
+                    <br>
+                    <br>
+                    <strong>Can you guess the ideal source of energy?</strong> Click on the icons to answer!
+                </div>
+                <div class="after_info">
+                    Great job on your workout! Now, it's time to replenish those carbs 
+                    and proteins that you lost during exercise. 
+                    <strong>Within 2 hours after your workout</strong>, make sure to eat 
+                    a meal that's <strong>high in carbs and protein to help optimise muscle gains</strong>. 
+                    <br>
+                    <br>
+                    <strong>Can you guess the ideal source of energy?</strong> Click on the icons to answer!
+                </div>
+            </div>
+            <div class="food_container d-flex justify-content-around">
+                <div class="food_box before_food">
+                    <div class="food_row food_row_odd">
+                        <div class="position-relative bubble_box" id="nasi_lemak">
+                            <img data-type="before" class="img-fluid food_img" src="../assets/images/excercise/nasi_lemak.png" alt="nasi_lemak"/>
+                            <img class="small_icon cross" src="../assets/images/excercise/cross.png" alt="cross" />
+                        </div>
+                        <div class="position-relative bubble_box" id="roti_prata">
+                            <img data-type="before" class="img-fluid food_img" src="../assets/images/excercise/roti_prata.png" alt="roti_prata"/>
+                            <img class="small_icon cross" src="../assets/images/excercise/cross.png" alt="cross" />
+                        </div>
+                        <div class="position-relative bubble_box" id="bagel">
+                            <img data-type="before" class="img-fluid food_img" src="../assets/images/excercise/bagel.png?v=1.0" alt="bagel"/>
+                            <img class="small_icon tick" src="../assets/images/excercise/tick.png" alt="tick" />
+                        </div>
+                    </div>
+                    <div class="food_row food_row_even">
+                        <div class="position-relative bubble_box" id="steamed_buns">
+                            <img data-type="before" class="img-fluid food_img" src="../assets/images/excercise/steamed_buns.png" alt="steamed_buns"/>
+                            <img class="small_icon cross" src="../assets/images/excercise/cross.png" alt="cross" />
+                        </div>
+                        <div class="position-relative bubble_box" id="pudding">
+                            <img data-type="before" class="img-fluid food_img" src="../assets/images/excercise/pudding.png" alt="pudding"/>
+                            <img class="small_icon cross" src="../assets/images/excercise/cross.png" alt="cross" />
+                        </div>
+                        <div class="position-relative bubble_box" id="cotton_candy">
+                            <img data-type="before" class="img-fluid food_img" src="../assets/images/excercise/cotton_candy.png" alt="cotton_candy"/>
+                            <img class="small_icon cross" src="../assets/images/excercise/cross.png" alt="cross" />
+                        </div>
+                        <div class="position-relative bubble_box" id="kueh_lapis">
+                            <img data-type="before" class="img-fluid food_img" src="../assets/images/excercise/kueh_lapis.png" alt="kueh_lapis"/>
+                            <img class="small_icon cross" src="../assets/images/excercise/cross.png" alt="cross" />
+                        </div>
+                    </div>
+                </div>
+                <div class="food_box during_food">
+                    <div class="food_row food_row_even d-flex">
+                        <div class="position-relative bubble_box" id="granola_bar">
+                            <img data-type="during" class="img-fluid food_img" src="../assets/images/excercise/granola_bar.png?v=1.0" alt="granola_bar"/>
+                            <img class="small_icon cross" src="../assets/images/excercise/cross.png" alt="cross" />
+                        </div>
+                        <div class="position-relative bubble_box" id="curry_puff">
+                            <img data-type="during" class="img-fluid food_img" src="../assets/images/excercise/curry_puff.png" alt="curry_puff"/>
+                            <img class="small_icon cross" src="../assets/images/excercise/cross.png" alt="cross" />
+                        </div>
+                        <div class="position-relative bubble_box" id="sweet_potatoes">
+                            <img data-type="during" class="img-fluid food_img" src="../assets/images/excercise/sweet_potatoes.png" alt="sweet_potatoes"/>
+                            <img class="small_icon tick" src="../assets/images/excercise/tick.png" alt="tick" />
+                        </div>
+                        <div class="position-relative bubble_box" id="mac_cheese">
+                            <img data-type="during" class="img-fluid food_img" src="../assets/images/excercise/mac_cheese.png" alt="mac_cheese"/>
+                            <img class="small_icon cross" src="../assets/images/excercise/cross.png" alt="cross" />
+                        </div>
+                    </div>
+                    <div class="food_row food_row_odd">
+                        <div class="position-relative bubble_box" id="pancakes">
+                            <img data-type="during" class="img-fluid food_img" src="../assets/images/excercise/pancakes.png" alt="pancakes"/>
+                            <img class="small_icon cross" src="../assets/images/excercise/cross.png" alt="cross" />
+                        </div>
+                        <div class="position-relative bubble_box" id="isotonic_drink">
+                            <img data-type="during" class="img-fluid food_img" src="../assets/images/excercise/isotonic_drink.png" alt="isotonic_drink"/>
+                            <img class="small_icon cross" src="../assets/images/excercise/cross.png" alt="cross" />
+                        </div>
+                        <div class="position-relative bubble_box" id="churros">
+                            <img data-type="during" class="img-fluid food_img" src="../assets/images/excercise/churros.png" alt="churros"/>
+                            <img class="small_icon cross" src="../assets/images/excercise/cross.png" alt="cross" />
+                        </div>
+
+                    </div>
+                </div>
+                <div class="food_box after_food">
+                    <div class="food_row food_row_odd d-flex">
+                        <div class="position-relative bubble_box" id="bubble_tea">
+                            <img data-type="after" class="img-fluid food_img" src="../assets/images/excercise/bubble_tea.png" alt="bubble_tea"/>
+                            <img class="small_icon cross" src="../assets/images/excercise/cross.png" alt="cross" />
+                        </div>
+                        <div class="position-relative bubble_box" id="pumpkin_soup">
+                            <img data-type="after" class="img-fluid food_img" src="../assets/images/excercise/pumpkin_soup.png" alt="pumpkin_soup"/>
+                            <img class="small_icon cross" src="../assets/images/excercise/cross.png" alt="cross" />
+                        </div>
+                        <div class="position-relative bubble_box" id="fishball_noodles">
+                            <img data-type="after" class="img-fluid food_img" src="../assets/images/excercise/fishball_noodles.png" alt="fishball_noodles"/>
+                            <img class="small_icon cross" src="../assets/images/excercise/cross.png" alt="cross" />
+                        </div>
+                    </div>
+                    <div class="food_row food_row_even">
+                        <div class="position-relative bubble_box" id="waffles">
+                            <img data-type="after" class="img-fluid food_img" src="../assets/images/excercise/waffles.png" alt="waffles"/>
+                            <img class="small_icon cross" src="../assets/images/excercise/cross.png" alt="cross" />
+                        </div>
+                        <div class="position-relative bubble_box" id="sashimi">
+                            <img data-type="after" class="img-fluid food_img" src="../assets/images/excercise/sashimi.png" alt="sashimi"/>
+                            <img class="small_icon cross" src="../assets/images/excercise/cross.png" alt="cross" />
+                        </div>
+                        <div class="position-relative bubble_box" id="econ_rice">
+                            <img data-type="after" class="img-fluid food_img" src="../assets/images/excercise/econ_rice.png" alt="econ_rice"/>
+                            <img class="small_icon tick" src="../assets/images/excercise/tick.png" alt="tick" />
+                        </div>
+                        <div class="position-relative bubble_box" id="agar">
+                            <img data-type="after" class="img-fluid food_img" src="../assets/images/excercise/agar.png" alt="agar"/>
+                            <img class="small_icon cross" src="../assets/images/excercise/cross.png" alt="cross" />
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="answer_container">
+                <div class="close_container">
+                    <button class="gray_btn" data-type="before">CLOSE</button>
+                  </div>
+                <div class="ans_container">
+                    <div class="icon">
+                        <img class="answer_img correct_answer_img fade-in" src="../assets/images/excercise/tick.png" alt="correct"/>
+                        <img class="answer_img wrong_answer_img fade-in" src="../assets/images/excercise/cross.png" alt="wrong"/>
+                      </div>
+                      <div class="text">
+                        <div class="correct_ans_desc_container ans_desc_contain">
+                          <h2 class="orange header mb-2">Correct!</h2>
+                          <div id="correct_ans_desc"></div>
+                        </div>
+                        <div class="wrong_ans_desc_container ans_desc_contain">
+                          <h2 class="orange header mb-2">Try again!</h2>
+                          <div id="wrong_ans_desc"></div>
+                        </div>
+                      </div>
+                      <div class="demo_img_container"></div>
+                </div>
+            </div>
+
+            <div class="fade-in text-center col-12 alert alert-info alert_box" role="alert">
+                Please move to next exercise!
+            </div>
+        </div>
+      </div>
+      
+      <div class="score">
+        <p class="header score_text">Score:</p>
+        <div class="star_container">
+            <img class="img-fluid star" src="../assets/images/excercise/stroke.svg" alt="white star" />
+            <img class="img-fluid star" src="../assets/images/excercise/stroke.svg" alt="white star" />
+            <img class="img-fluid star" src="../assets/images/excercise/stroke.svg" alt="white star" />
+        </div>
+      </div>
+    </div>
+
+    <script type="text/javascript">
+
+        var _dishInfo = [
+            {
+                'id': 'nasi_lemak',
+                'correct': '0',
+                'desc': 'While <strong>Nasi Lemak</strong> can keep you full for longer, it&#39;s not typically the best choice for a quick and easy source of carbohydrates. It&#39;s often loaded with coconut milk and served with fried accompaniments, making it high in saturated fats. <br/> Eating a combination of protein and carbohydrates before exercise can help sustain energy and build muscle. Food with a high amount of fat or fiber before exercise should be avoided, as they may cause stomach upset and cramping.',
+            }, {
+                'id': 'roti_prata',
+                'correct': '0',
+                'desc': '<strong>Roti Prata</strong> might be a tasty treat, but it&#39;s not your best bet for a healthy carb source. This flaky, buttery bread is usually made from refined flour and cooked in a generous amount of ghee or butter, increasing its fat content.<br/> Eating a combination of protein and carbohydrates before exercise can help sustain energy and build muscle. Food with a high amount of fat or fiber before exercise should be avoided, as they may cause stomach upset and cramping.',
+            },  {
+                'id': 'bagel',
+                'correct': '1',
+                'desc': 'A <strong>chicken bagel</strong> sandwich is good meal option to consider before exercise. Like eggs, chicken breast is also a great source of protein. It contains lean meat so you can eat it without worrying too much about taking in excess fat right before you work out.<br/> Eating a combination of protein and carbohydrates before exercise can help sustain energy and build muscle. Food with a high amount of fat or fiber before exercise should be avoided, as they may cause stomach upset and cramping.',
+            }, {
+                'id': 'pudding',
+                'correct': '0',
+                'desc': '<strong>Pudding</strong> may be a comforting dessert, but it&#39;s not an ideal source of carbohydrates. Most puddings are high in sugar and fat.<br/>Eating a combination of protein and carbohydrates before exercise can help sustain energy and build muscle. Food with a high amount of fat or fiber before exercise should be avoided, as they may cause stomach upset and cramping.',
+            }, {
+                'id': 'steamed_buns',
+                'correct': '0',
+                'desc': '<strong>Steam buns</strong> are soft, fluffy, and delicious, but they&#39;re often made from white flour and frequently filled with sweet or fatty fillings.<br/>Eating a combination of protein and carbohydrates before exercise can help sustain energy and build muscle. Food with a high amount of fat or fiber before exercise should be avoided, as they may cause stomach upset and cramping.',
+            }, {
+                'id': 'cotton_candy',
+                'correct': '0',
+                'desc': '<strong>Cotton candy</strong> is a fun fairground treat, but it&#39;s essentially just spun sugar. It offers no nutritional benefits and can lead to a quick spike and crash in blood sugar levels.<br/>Eating a combination of protein and carbohydrates before exercise can help sustain energy and build muscle. Food with a high amount of fat or fiber before exercise should be avoided, as they may cause stomach upset and cramping.',
+            }, {
+                'id': 'kueh_lapis',
+                'correct': '0',
+                'desc': '<strong>Kueh Lapis</strong> might seem colourful and tasty, but it&#39;s not the best source of carbohydrates. Made mostly from white rice flour, sugar, and coconut milk, and can be high in sugar and saturated fat.<br/> Eating a combination of protein and carbohydrates before exercise can help sustain energy and build muscle. Food with a high amount of fat or fiber before exercise should be avoided, as they may cause stomach upset and cramping.',
+            }, {
+                'id': 'granola_bar',
+                'correct': '0',
+                'desc': '<strong>Chocolate bars</strong> are often packed with added sugars and fats, which can outweigh the benefits of their nutrition content. Consuming chocolate bars while working out might cause digestive discomfort although you may get a quick energy boost.<br/>For immediate energy during exercise, Sports performance drinks, gels, and chews work great and are made from the type of carbs that won’t cause gastrointestinal distress.',
+            }, {
+                'id': 'curry_puff',
+                'correct': '0',
+                'desc': 'A <strong>curry puff</strong> may satisfy your taste buds, but it won&#39;t do much for your exercise goals. These deep-fried snacks are filled with curried ingredients, encased in a buttery pastry. High in fats, they don&#39;t make the best carb choice.For immediate energy during exercise, Sports performance drinks, gels, and chews work great and are made from the type of carbs that won’t cause gastrointestinal distress.',
+            }, {
+                'id': 'mac_cheese',
+                'correct': '0',
+                'desc': '<strong>Mac &amp; cheese</strong>, while delicious, is typically made with refined pasta and loaded with high-fat cheese, making it a less healthy carb choice. Consuming mac &amp; cheese while working out might cause digestive discomfort.<br/> For immediate energy during exercise, Sports performance drinks, gels, and chews work great and are made from the type of carbs that won’t cause gastrointestinal distress.',
+            }, {
+                'id': 'pancakes',
+                'correct': '0',
+                'desc': '<strong>Traditional pancakes</strong> made from white flour offer less in the way of nutrients and fiber. Top that off with syrup, and you&#39;ve got a sugar-heavy breakfast. Instead, try making pancakes with whole grain flour or oats, and top with fresh fruits.<br/>For immediate energy during exercise, Sports performance drinks, gels, and chews work great and are made from the type of carbs that won’t cause gastrointestinal distress.',
+            }, {
+                'id': 'isotonic_drink',
+                'correct': '1',
+                'desc': "During long bouts of intense exercise, <strong>isotonic drinks</strong> can be a lifesaver. They are designed to quickly replenish fluids, electrolytes, and energy, making them a good source of fast-acting carbohydrates when you need them the most. Just remember, for regular hydration needs when you&#39;re not exercising intensely, water is usually sufficient.<br/>For immediate energy during exercise, Sports performance drinks, gels, and chews work great and are made from the type of carbs that won’t cause gastrointestinal distress.",
+            }, {
+                'id': 'churros',
+                'correct': '0',
+                'desc': '<strong>Churros</strong>, while delicious, are deep-fried and coated in sugar, making them a poor choice for a carbohydrate source. They are high in fat and might cause digestive discomfort.<br/>For immediate energy during exercise, Sports performance drinks, gels, and chews work great and are made from the type of carbs that won’t cause gastrointestinal distress.',
+            }, {
+                'id': 'sweet_potatoes',
+                'correct': '0',
+                'desc': "While <strong>sweet potatoes</strong> are a fantastic source of complex carbohydrates, fibre, and other nutrients, they are not practical during exercise. Consuming sweet potatoes while working out might cause digestive discomfort, and their slow energy release isn&#39;t ideal when you need a quick energy boost.<br/> For immediate energy during exercise, Sports performance drinks, gels, and chews work great and are made from the type of carbs that won’t cause gastrointestinal distress.",
+            }, {
+                'id': 'bubble_tea',
+                'correct': '0',
+                'desc': '<strong>Bubble tea</strong> might be a popular drink, but it&#39;s not the best source of healthy carbohydrates and lack important nutrients such as proteins. The tapioca pearls in it are primarily starch and the drink is often loaded with added sugars.<br/>It is important to eat a balanced meal with a mixture of carbohydrates and proteins within two hours after exercising. Carbohydrates restore your depleted levels of glycogen (a form of carbohydrate stored in the muscles) and proteins prevent the breakdown of your existing muscles, in a process called muscle protein synthesis.',
+            }, {
+                'id': 'pumpkin_soup',
+                'correct': '0',
+                'desc': '<strong>Pumpkin soup</strong> can be a healthy choice, but it&#39;s not a primary source of carbohydrates and lack important nutrients such as proteins. While pumpkins do contain some carbs, the quantity is relatively low.<br/> It is important to eat a balanced meal with a mixture of carbohydrates and proteins within two hours after exercising. Carbohydrates restore your depleted levels of glycogen (a form of carbohydrate stored in the muscles) and proteins prevent the breakdown of your existing muscles, in a process called muscle protein synthesis.',
+            }, {
+                'id': 'fishball_noodles',
+                'correct': '0',
+                'desc': '<strong>Fishball noodles</strong> is low in energy, fat, saturated fat and cholesterol. Hence, it is a good choice for those who are watching their weight or blood cholesterol levels. However, it may not have sufficient energy for a recovery meal after a moderate-intense exercise.<br/>It is important to eat a balanced meal with a mixture of carbohydrates and proteins within two hours after exercising. Carbohydrates restore your depleted levels of glycogen (a form of carbohydrate stored in the muscles) and proteins prevent the breakdown of your existing muscles, in a process called muscle protein synthesis.',
+            }, {
+                'id': 'waffles',
+                'correct': '0',
+                'desc': '<strong>Waffles</strong>, especially those made from refined flour, are often low in fibre and can be high in added sugars, particularly when served with sweet toppings. Instead, consider having a banana or whole grain toast for a healthier carb choice. It is important to eat a balanced meal with a mixture of carbohydrates and proteins within two hours after exercising. Carbohydrates restore your depleted levels of glycogen (a form of carbohydrate stored in the muscles) and proteins prevent the breakdown of your existing muscles, in a process called muscle protein synthesis.',
+            }, {
+                'id': 'fishball_noodles',
+                'correct': '0',
+                'desc': '<strong>Fishball noodles</strong> is low in energy, fat, saturated fat and cholesterol. Hence, it is a good choice for those who are watching their weight or blood cholesterol levels. However, it may not have sufficient energy for a recovery meal after a moderate-intense exercise.<br/>It is important to eat a balanced meal with a mixture of carbohydrates and proteins within two hours after exercising. Carbohydrates restore your depleted levels of glycogen (a form of carbohydrate stored in the muscles) and proteins prevent the breakdown of your existing muscles, in a process called muscle protein synthesis.',
+            }, {
+                'id': 'sashimi',
+                'correct': '0',
+                'desc': '<strong>Sashimi</strong> is a great source of protein, but it doesn&#39;t provide carbohydrates. If you&#39;re looking for a balanced meal, enjoy your sashimi with a side of brown rice or quinoa.<br/>It is important to eat a balanced meal with a mixture of carbohydrates and proteins within two hours after exercising. Carbohydrates restore your depleted levels of glycogen (a form of carbohydrate stored in the muscles) and proteins prevent the breakdown of your existing muscles, in a process called muscle protein synthesis.',
+            }, {
+                'id': 'agar',
+                'correct': '0',
+                'desc': '<strong>Agar-agar</strong> might seem like a light dessert, While it&#39;s low in calories and fat, it&#39;s also not a significant source of carbohydrates and high in sugar.<br/> It is important to eat a balanced meal with a mixture of carbohydrates and proteins within two hours after exercising. Carbohydrates restore your depleted levels of glycogen (a form of carbohydrate stored in the muscles) and proteins prevent the breakdown of your existing muscles, in a process called muscle protein synthesis.',
+            }, {
+                'id': 'econ_rice',
+                'correct': '1',
+                'desc': '<strong>Economical Rice</strong>, a diverse assortment of dishes, is an excellent choice. It typically includes a variety of whole grains, proteins, and vegetables, offering a well-rounded and nutritious post- workout meal.<br/>It is important to eat a balanced meal with a mixture of carbohydrates and proteins within two hours after exercising. Carbohydrates restore your depleted levels of glycogen (a form of carbohydrate stored in the muscles) and proteins prevent the breakdown of your existing muscles, in a process called muscle protein synthesis.',
+            }, 
+        ];
+      
+        $(document).ready(function(){
+            //default on page load.
+            $('.info div').hide();
+            $('.food_box').hide();
+            $('.body_img').hide();
+
+            $('.before_img').show();
+            $('.before_info').show();
+            $('.before_food').show();
+            $('.answer_container').hide();
+            $('.alert_box').hide();
+
+
+            function clickRedButton(type){
+                $('.big_btn').removeClass('active');
+                $('.'+type+'_btn').addClass("active");
+                
+                $('.gray_btn').attr('data-type', type);
+
+                // hide everything
+                $('.info div').hide();
+                $('.food_box').hide();
+                $('.body_img').hide();
+                $('.answer_container').hide();
+                
+                // show now 
+                $('.'+type+'_info').show();
+                $('.'+type+'_img').show();
+                $('.'+type+'_food').show();
+
+                // hide alert box 
+                $('.alert_box').hide();
+            }
+            
+            var correctAns = 0;
+            function checkCorrectAns(exercise, dish){   
+                // remove visible cross icon fading class
+                // $('.cross').removeClass('fade-in');
+
+                $('.'+exercise+'_food').hide();
+
+                for (var i = 0; i < _dishInfo.length; i++) {
+                    if(_dishInfo[i].id == dish){
+
+                        $('.answer_img').hide();
+                        $('.ans_desc_contain').hide();
+
+                        if(_dishInfo[i].correct == 1){
+
+                            //right ans
+                            $('.correct_answer').show();
+                            $('.correct_ans_desc_container').show();
+                            $('.correct_answer_img').show();
+
+                            $('#correct_ans_desc').html(_dishInfo[i].desc);
+
+                            // show the star
+                            correctAns++;
+                            $('.star:nth-child('+correctAns+')').attr('src','../assets/images/excercise/star.svg');
+
+                            // show small icon 
+                            $('.'+exercise+'_food .cross').hide();
+                            $('#'+_dishInfo[i].id+' .tick').addClass('fade-in').show();
+
+                            if(correctAns != 3){
+                                // show alert box 
+                                $('.alert_box').show();
+                            }
+
+                            // hide the close button 
+                            $('.gray_btn').hide();
+                            
+                        }else{
+
+                            // wrong ans
+                            $('.wrong_answer').show();
+                            $('.wrong_ans_desc_container').show();
+                            $('.wrong_answer_img').show();
+
+                            $('.demo_img_container').html('<img class="demo_img img-fluid" src="../assets/images/excercise/full/'+_dishInfo[i].id+'.png" alt="'+_dishInfo[i].id+'" />');
+
+                            $('#wrong_ans_desc').html(_dishInfo[i].desc);
+
+                            // show small icon 
+                            $('.'+exercise+'_food .cross').removeClass('fade-in');
+                            $('#'+_dishInfo[i].id+' .cross').addClass('fade-in').show();
+
+                            // show gray btn
+                            $('.gray_btn').show();
+
+                        }
+
+                        // show the image in answer box
+                        $('.ans_container').show();
+                        $('.demo_img_container').html('<img class="demo_img" src="../assets/images/excercise/'+_dishInfo[i].id+'.png" alt="'+_dishInfo[i].id+'" />');
+                    }
+                }
+
+                // answer ready to show
+                $('.answer_container').show();
+            }
+
+            // when click red button 
+            $('.big_btn').on('click', function(){
+                var type = $(this).data('type');
+
+                clickRedButton(type);
+            });
+
+            // when click red button 
+            $('.food_img').on('click', function(){
+                var exercise_type = $(this).data('type');
+                var dish = $(this).attr('alt');
+                checkCorrectAns(exercise_type, dish);
+            });
+
+            //close btn clicked for female.
+            $(".gray_btn").on('click', function(){
+                var exercise_type = $('.buttons .active').data('type');
+
+                // console.log('close '+exercise_type);
+                
+                $('.answer_container').hide();
+                $('.food_box').hide();
+                $('.'+exercise_type+'_food').show();
+
+                // hide alert box 
+                $('.alert_box').hide();
+            });
+
+        });
+    </script>
+</body>
+
+</html>

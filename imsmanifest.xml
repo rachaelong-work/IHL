@@ -1,0 +1,203 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<manifest identifier="example_course" version="1.0" xmlns="http://www.imsglobal.org/xsd/imsmanifest_v1p2">
+  <metadata>
+    <schema>Active Health Content</schema>
+    <schemaversion>1.2</schemaversion>
+    <title>Active Health SCORM Course</title>
+    <language>en-US</language>
+  </metadata>
+  <organizations>
+    <organization identifier="active_health">
+      <title>Welcome to Physical Wellness</title>
+      <item identifier="infographic_item" identifierref="infographic_resource">
+        <title>Discover the secrets of a stronger, fitter, and healthier you with our interactive zones: Move Better, Eat better, and Rest Better.</title>
+      </item>
+    </organization>
+  </organizations>
+  <resources>
+    <resource identifier="infographic_resource" type="webcontent" href="index.html">
+      <file href="index.html"/>
+      <file href="move-better/page_1.html"/>
+      <file href="move-better/page_2.html"/>
+      <file href="move-better/page_3.html"/>
+      <file href="move-better/page_4.html"/>
+      <file href="move-better/page_5.html"/>
+      <file href="eat-better/page_1.html"/>
+      <file href="eat-better/page_2.html"/>
+      <file href="eat-better/page_3.html"/>
+      <file href="eat-better/page_4.html"/>
+      <file href="eat-better/page_5.html"/>
+      <file href="eat-better/page_5.html"/>
+      <file href="rest-better/page_1.html"/>
+      <file href="rest-better/page_2.html"/>
+      <file href="rest-better/page_3.html"/>
+      <file href="rest-better/page_4.html"/>
+      <file href="rest-better/page_5.html"/>
+      <file href="assets/css/swim.css"/>
+      <file href="assets/css/style.min.css"/>
+      <file href="assets/css/rest.css"/>
+      <file href="assets/css/move.min.css"/>
+      <file href="assets/css/gym.css"/>
+      <file href="assets/css/eat6.css"/>
+      <file href="assets/css/eat5.css"/>
+      <file href="assets/css/eat4.css"/>
+      <file href="assets/css/eat3.css"/>
+      <file href="assets/css/eat2.css"/>
+      <file href="assets/css/eat1.css"/>
+      <file href="assets/css/eat.css"/>
+      <file href="assets/css/4q.min.css"/>
+      <file href="assets/js/skills.js"/>
+      <file href="assets/js/main.js"/>
+      <file href="assets/js/4q.js"/>
+
+      <file href="assets/images/SSC.png"/>
+      <file href="assets/images/logo.png"/>
+      <file href="assets/images/bg.png"/>
+      <file href="assets/images/all_btns.png"/>
+      <file href="assets/images/intro/man.gif"/>
+      <file href="assets/images/plate/wheel1.png"/>
+      <file href="assets/images/plate/spinning.gif"/>
+      <file href="assets/images/plate/wheel2.png"/>
+      <file href="assets/images/plate/wheel3.png"/>
+      <file href="assets/images/food_tips/protein.png"/>
+      <file href="assets/images/food_tips/fat.png"/>
+      <file href="assets/images/food_tips/calcium.png"/>
+      <file href="assets/images/food_tips/calories.png"/>
+      <file href="assets/images/food_tips/swipe.gif"/>
+      <file href="assets/images/food_tips/student.gif"/>
+      <file href="assets/images/food_tips/table.png"/>
+      <file href="assets/images/body_fat/male.png"/>
+      <file href="assets/images/body_fat/female.png"/>
+      <file href="assets/images/body_fat/question.png"/>
+      <file href="assets/images/body_fat/correct.gif"/>
+      <file href="assets/images/body_fat/wrong.gif"/>
+      <file href="assets/images/fridge/info_dairy.png"/>
+      <file href="assets/images/fridge/info_fresh.png"/>
+      <file href="assets/images/fridge/info_leanmeat.png"/>
+      <file href="assets/images/fridge/fridge_fish.png"/>
+      <file href="assets/images/fridge/fridge_chicken.png"/>
+      <file href="assets/images/fridge/fridge_peas.png"/>
+      <file href="assets/images/fridge/fridge-vegetables.png"/>
+      <file href="assets/images/fridge/fridge_dairy.png"/>
+      <file href="assets/images/fridge/table.png"/>
+      <file href="assets/images/excercise/before_exercise.png"/>
+      <file href="assets/images/excercise/during_exercise.png"/>
+      <file href="assets/images/excercise/after_exercise.png"/>
+      <file href="assets/images/excercise/nasi_lemak.png"/>
+      <file href="assets/images/excercise/roti_prata.png"/>
+      <file href="assets/images/excercise/cross.png"/>
+      <file href="assets/images/excercise/bagel.png"/>
+      <file href="assets/images/excercise/tick.png"/>
+      <file href="assets/images/excercise/steamed_buns.png"/>
+      <file href="assets/images/excercise/pudding.png"/>
+      <file href="assets/images/excercise/cotton_candy.png"/>
+      <file href="assets/images/excercise/kueh_lapis.png"/>
+      <file href="assets/images/excercise/granola_bar.png"/>
+      <file href="assets/images/excercise/curry_puff.png"/>
+      <file href="assets/images/excercise/sweet_potatoes.png"/>
+      <file href="assets/images/excercise/mac_cheese.png"/>
+      <file href="assets/images/excercise/pancakes.png"/>
+      <file href="assets/images/excercise/isotonic_drink.png"/>
+      <file href="assets/images/excercise/churros.png"/>
+      <file href="assets/images/excercise/bubble_tea.png"/>
+      <file href="assets/images/excercise/pumpkin_soup.png"/>
+      <file href="assets/images/excercise/fishball_noodles.png"/>
+      <file href="assets/images/excercise/waffles.png"/>
+      <file href="assets/images/excercise/sashimi.png"/>
+      <file href="assets/images/excercise/econ_rice.png"/>
+      <file href="assets/images/excercise/agar.png"/>
+      <file href="assets/images/excercise/stroke.svg"/>
+      <file href="assets/images/move_better/man_jogging.webp"/>
+      <file href="assets/images/gifs/man-running.gif"/>
+      <file href="assets/images/gifs/move-well-scale.gif"/>
+      <file href="assets/images/gifs/stretching.gif"/>
+      <file href="assets/images/gifs/weightlifting.gif"/>
+      <file href="assets/images/gifs/move-well-weight.gif"/>
+      <file href="assets/images/gifs/swimmer.gif"/>
+      <file href="assets/images/move_better/water_overlay.png"/>
+      <file href="assets/images/gifs/weightlifting.gif"/>
+      <file href="assets/images/move_better/4q/4qmodel_img.png"/>
+      <file href="assets/images/gifs/ab_crunches.gif"/>
+      <file href="assets/images/gifs/plank_push_up.gif"/>
+      <file href="assets/images/gifs/weightswing.gif"/>
+      <file href="assets/images/gifs/weightlifting.gif"/>
+      <file href="assets/images/rest/red_clock_animate.gif"/>
+      <file href="assets/images/rest/blue_clock_animate.gif"/>
+      <file href="assets/images/rest/green_clock_animate.gif"/>
+      <file href="assets/images/rest/red_girl_open.png"/>
+      <file href="assets/images/rest/red_girl_sleep.png"/>
+      <file href="assets/images/rest/40yo.png"/>
+      <file href="assets/images/rest/40yo_sleep.png"/>
+      <file href="assets/images/rest/65yo.png"/>
+      <file href="assets/images/rest/65yo_sleep.png"/>
+      <file href="assets/images/rest/yoga_girl.png"/>
+      <file href="assets/images/rest/physical-health.svg"/>
+      <file href="assets/images/rest/mental-health.svg"/>
+      <file href="assets/images/rest/academic-performance.svg"/>
+      <file href="assets/images/rest/sports-performance.svg"/>
+      <file href="assets/images/food_tips/swipe.gif"/>
+      <file href="assets/images/rest/physical_1.png"/>
+      <file href="assets/images/rest/physical_2.png"/>
+      <file href="assets/images/rest/physical_3.png"/>
+      <file href="assets/images/rest/physical_4.png"/>
+      <file href="assets/images/rest/cog_1.png"/>
+      <file href="assets/images/rest/cog_2.png"/>
+      <file href="assets/images/rest/cog_3.png"/>
+      <file href="assets/images/rest/cog_4.png"/>
+      <file href="assets/images/rest/emo_1.png"/>
+      <file href="assets/images/rest/emo_2.png"/>
+      <file href="assets/images/rest/emo_3.png"/>
+      <file href="assets/images/rest/emo_4.png"/>
+      <file href="assets/images/rest/physical_bg.png"/>
+      <file href="assets/images/rest/cognitive_bg.png"/>
+      <file href="assets/images/rest/emotional_bg.png"/>
+      <file href="assets/images/modal-bg.png"/>
+      <file href="assets/images/intro/table_w_food.png"/>
+      <file href="assets/images/fridge/fridge.png"/>
+      <file href="assets/images/excercise/score.png"/>
+      <file href="assets/images/move_better/gym_bg.png"/>
+      <file href="assets/images/rest/snooze_man.gif"/>
+      <file href="assets/images/rest/physical_bg.png"/>
+      <file href="assets/images/rest/page_6_bg.png"/>
+      <file href="assets/images/rest/temp_overlay.png"/>
+      <file href="assets/images/rest/temp_overlay2.png"/>
+      <file href="assets/images/move_better/pool.png"/>
+      <file href="assets/images/move_better/4q/quiz_bg.png"/>
+      <file href="assets/images/move_better/4q/orange_floor.png"/>
+      <file href="assets/images/move_better/4q/white_circle.png"/>
+      <file href="assets/images/move_better/fitness_bg.webp"/>
+      <file href="assets/images/move_better/fitness_bg.webp"/>
+      <file href="assets/images/move_better/score_bg.png"/>
+      <file href="assets/images/gifs/sidestep.gif"/>
+      <file href="assets/images/gifs/bg_tennis.gif"/>
+      <file href="assets/images/gifs/bg_yoga.gif"/>
+      <file href="assets/images/gifs/bg_long_jump.gif"/>
+      <file href="assets/images/gifs/bg_soccer_1.gif"/>
+      <file href="assets/images/gifs/winning-race.gif"/>
+      <file href="assets/images/icons/eat.svg"/>
+      <file href="assets/images/icons/move.svg"/>
+      <file href="assets/images/icons/rest.svg"/>
+      <file href="assets/images/bg.png"/>
+      <file href="assets/images/icons/arrow-left-circle.svg"/>
+      <file href="assets/images/icons/arrow-right-circle.svg"/>
+      <file href="assets/font/Avenir.ttc"/>
+      <file href="assets/font/Avenir-Book.ttf"/>
+      <file href="assets/font/Avenir-Black.ttf"/>
+      <file href="assets/fonts/Avenir-Medium.woff2"/>
+      <file href="assets/fonts/Avenir-Medium.woff"/>
+      <file href="assets/fonts/Avenir-Light.woff"/>
+      <file href="assets/fonts/Avenir-Light.woff2"/>
+      <file href="assets/fonts/Avenir-Medium.eot"/>
+      <file href="assets/fonts/Avenir-Heavy.woff"/>
+      <file href="assets/fonts/Avenir-Heavy.woff2"/>
+      <file href="assets/fonts/Avenir-Light.eot"/>
+      <file href="assets/fonts/Avenir-Book.woff2"/>
+      <file href="assets/fonts/Avenir-Heavy.eot"/>
+      <file href="assets/fonts/Avenir-Black.woff2"/>
+      <file href="assets/fonts/Avenir-Book.eot"/>
+      <file href="assets/fonts/Avenir-Book.woff"/>
+      <file href="assets/fonts/Avenir-Black.eot"/>
+      <file href="assets/fonts/Avenir-Black.woff"/>
+    </resource>
+  </resources>
+</manifest>

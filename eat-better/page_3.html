@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en-US">
+<head>
+  <meta charset="utf-8">
+
+  <title>Eat better - Eat right, feel bright</title>
+  <meta http-equiv="x-ua-compatible" content="IE=edge"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1,user-scalable=no,shrink-to-fit=no,minimal-ui"/>
+  <meta name="apple-mobile-web-app-capable" content="yes"/>
+
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css" />
+
+  <script src="https://code.jquery.com/jquery-3.6.4.min.js" integrity="sha256-oP6HI9z1XaZNBrJURtCoUT5SUnxFr8s3BzRl+cbzUq8=" crossorigin="anonymous"></script>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-KK94CHFLLe+nY2dmCWGMq91rCGa5gtU4mk92HdvYe+M/SXH301p5ILy+dN9+nJOZ" crossorigin="anonymous">
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha3/dist/js/bootstrap.bundle.min.js" integrity="sha384-ENjdO4Dr2bkBIFxQpeoTz1HIcje39Wm4jDKdf19U8gI4ddQ3GYNS7NTKfAdVQSZe" crossorigin="anonymous"></script>
+  
+  <link rel="stylesheet" href="../assets/css/eat.css?ver=1.1.1">
+  <link rel="stylesheet" href="../assets/css/eat3.css?ver=1.1.1">
+  
+</head>
+
+<body>
+
+  <div class="div_wrapper">
+    <div class="row container_width">
+      <div class="info_section">
+        <h2 class="orange header">Eat right, feel bright</h2>
+        <div class="desc mb-2">Fuel up with the right food to feel your best, especially while we're still young!</div>
+        <div><strong>Give your body a boost by focusing on these nutrients</strong> for a healthy metabolism and prevent development of chronic conditions.</div>
+      </div>
+
+      <div class="card_section">
+        <div class="swiper foodSwiper">
+          <div class="swiper-wrapper">
+
+            <div class="swiper-slide white_box">
+              <div class="card_content row align-items-center">
+                <img class="card_img col-4" src="../assets/images/food_tips/protein.png" alt="Protein"/>
+                <div class="card_desc col-8">
+                  <h3 class="orange sub_header mb-2">Protein</h3>
+                  <div>
+                    <p>Protein is essential for <strong>muscle growth, energy</strong> and <strong>tissue repair.</strong></p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="swiper-slide white_box">
+              <div class="card_content row align-items-center">
+                <img class="card_img col-4" src="../assets/images/food_tips/fat.png" alt="Fat"/>
+                <div class="card_desc col-8">
+                  <h3 class="orange sub_header mb-2">Fat</h3>
+                  Limit fat intake to <strong>no more than 30%</strong> of total energy intake.
+                </div>
+              </div>
+            </div>
+
+            <div class="swiper-slide white_box">
+              <div class="card_content row align-items-center">
+                <img class="card_img col-4" src="../assets/images/food_tips/calcium.png" alt="Calcium"/>
+                <div class="card_desc col-8">
+                  <h3 class="orange sub_header mb-2">Calcium</h3>
+                  Calcium intake and exercise are important to achieve <strong>peak bone mass.</strong>
+                </div>
+              </div>
+            </div>
+
+            <div class="swiper-slide white_box">
+              <div class="card_content row align-items-center">
+                <img class="card_img col-4" src="../assets/images/food_tips/calories.png" alt="Calories"/>
+                <div class="card_desc col-8">
+                  <h3 class="orange sub_header mb-2">Adequate Calories</h3>
+                  Consume adequate calories to <strong>maintain a healthy weight.</strong>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="row align-items-center justify-content-end mt-3">
+            <div class="col-2">
+              <img class="img-fluid swipe_icon" src="../assets/images/food_tips/swipe.gif" alt="swipe"/>
+            </div>
+            <div class="col-5 col-sm-4"><small>Swipe left/right to <br/> reveal more tips!</small></div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <img class="boy_eating" src="../assets/images/food_tips/student.gif" alt="boy"/>
+    <img class="table_btm" src="../assets/images/food_tips/table.png?v1" alt="table"/>
+  </div>
+  
+
+  <!-- Swiper JS -->
+  <script src="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.js"></script>
+
+  <!-- Initialize Swiper -->
+  <script>
+    var swiper = new Swiper(".foodSwiper", {
+      effect: "cards",
+      grabCursor: true,
+      loop: true,
+    });
+  </script>
+</body>
+
+</html>
