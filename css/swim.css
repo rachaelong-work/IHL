@@ -1,0 +1,113 @@
+@font-face {
+    font-family: "Avenir";
+    src: url("../font/Avenir.ttc") format("truetype");
+    font-display: swap;
+  }
+
+  body {
+    font-family: "Avenir";
+  }
+
+  body, html {
+    background-color:#ceebf0;
+    height:100%;
+    font-size:14px;
+    line-height: 1.2rem;
+  }
+
+  .tablet_size
+  {
+    width:700px;
+    height:700px;
+    margin:auto !important;
+    position: relative;
+  }
+
+  .pool_background
+  {
+    background-image: url("../images/move_better/pool.png");
+    height: 100%;
+    background-position: bottom;
+    background-repeat: no-repeat;
+    background-size: contain;
+    overflow-x: hidden;
+  }
+
+  .pool_title
+  {
+    text-align:center;
+    margin-top:3rem;
+  }
+
+  .orange_header
+  {
+    color: rgb(250 126 40);
+  }
+
+  .blue_header
+  {
+    color: #014976;
+  }
+
+  .mid-div
+  {
+    margin-top:12rem;
+  }
+
+  .pool_textbox
+  {
+    text-align:center;
+  }
+
+  .swim-img {
+      position: absolute;
+      width:280px;
+      bottom: 20px;
+      left: calc(50% - 170px);
+      @media only screen and (max-width: 600px) {
+        width:200px;
+        bottom: 0;
+        left: calc(50% - 140px);
+      }
+      transition: left 0.8s ease-in;
+
+      &.left {
+        transform: rotateY(180deg);
+      }
+
+      &.right {
+        transform: none;
+      }
+  }
+
+  .water_overlay {
+    position: absolute;
+    width: 100%;
+    bottom: 0;
+    left: 0;
+  }
+
+  @media only screen and (max-width: 768px) {
+    .tablet_size
+    {
+      width:auto;
+      height:100%;
+    }
+
+    .pool_title
+    {
+      text-align:center;
+      margin-top:1rem;
+    }
+
+    .mid-div
+    {
+      margin-top:7rem;
+    }
+
+    .pool_textbox
+    {
+      padding:0 5rem;
+      margin-bottom:4rem;
+    }
+  }

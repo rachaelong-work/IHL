@@ -1,0 +1,98 @@
+
+@font-face {
+  font-family: "Avenir";
+  src: url("../font/Avenir.ttc") format("truetype");
+  font-display: swap;
+}
+
+body {
+  font-family: "Avenir";
+}
+
+body, html {
+  background-color:#e6f3e9;
+  height:100%;
+  font-size:14px;
+  line-height: 1.2rem;
+}
+
+.tablet_size
+{
+  width:700px;
+  height:700px;
+  margin:auto !important;
+  position: relative;
+}
+
+.gym_background
+{
+  background-image: url("../images/move_better/gym_bg.png");
+  height: 100%;
+  background-position: bottom;
+  background-repeat: no-repeat;
+  background-size: contain; /* Bala, you can experiment with contain or cover */
+  overflow-x: hidden;
+}
+
+.gym_title
+{
+  text-align:center;
+  margin-top:3rem;
+}
+
+.orange_header
+{
+  color: rgb(250 126 40);
+}
+
+.blue_header
+{
+  color: #014976;
+}
+
+.mid-div
+{
+  margin-top:12rem;
+}
+
+.gym_textbox
+{
+  text-align:center;
+}
+
+.weight_lift {
+  position: absolute;
+  width:320px;
+  bottom: 10px;
+  left: calc(50% - 170px);
+  @media only screen and (max-width: 600px) {
+    width:250px;
+    bottom: 0;
+    left: calc(50% - 140px);
+  }
+}
+
+@media only screen and (max-width: 768px) {
+  .tablet_size
+  {
+    width:auto;
+    height:100%;
+  }
+
+  .gym_title
+  {
+    text-align:center;
+    margin-top:1rem;
+  }
+
+  .mid-div
+  {
+    margin-top:7rem;
+  }
+
+  .gym_textbox
+  {
+    padding:0 5rem;
+    margin-bottom:4rem;
+  }
+}
